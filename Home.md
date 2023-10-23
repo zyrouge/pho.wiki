@@ -1,1 +1,1 @@
-Welcome to the pho wiki!
+Welcome to the Pho wiki!
