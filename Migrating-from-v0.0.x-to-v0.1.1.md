@@ -1,6 +1,6 @@
 The migration can be done in two ways,
 
-- By reinstall every application. (Recommended)
+- By reinstalling every application. (Recommended)
 - By manually editing the configuration files.
 
 ## Manually editing the configuration files
